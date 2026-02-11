@@ -47,9 +47,9 @@
     - [x] Task: Add input fields for Medical Aid Contributions.
     - [x] Task: Add input fields for Retirement Annuity (RA) Contributions.
     - [x] Task: Add input fields for Donations to approved organizations.
-- [ ] Task: Create tooltip component for deductible examples.
-    - [ ] Task: Write tests for the tooltip component.
-    - [ ] Task: Develop a reusable tooltip component.
+- [x] Task: Create tooltip component for deductible examples.
+    - [x] Task: Write tests for the tooltip component.
+    - [x] Task: Develop a reusable tooltip component.
 - [ ] Task: Populate tooltips with South African deductible examples.
     - [ ] Task: Research and compile examples for each deductible type.
     - [ ] Task: Integrate tooltips with deductible input fields.
