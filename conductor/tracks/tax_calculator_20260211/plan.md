@@ -56,9 +56,9 @@
 - [x] Task: Update tax calculation logic to include deductibles.
     - [x] Task: Write tests for tax calculation with deductibles, covering various scenarios and limits.
     - [x] Task: Modify the tax calculation function to incorporate eligible deductibles according to SA tax law. [3e57e6c]
-- [~] Task: Display tax savings from deductibles.
-    - [ ] Task: Write tests to verify the accurate display of tax savings.
-    - [ ] Task: Show a breakdown of how each deductible impacts the final tax liability.
+- [x] Task: Display tax savings from deductibles.
+    - [x] Task: Write tests to verify the accurate display of tax savings.
+    - [x] Task: Show a breakdown of how each deductible impacts the final tax liability.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Deductibles Input and Impact' (Protocol in workflow.md)
 
 ### Phase 3: Tax-Advantaged Accounts and Investment Impact Visualization

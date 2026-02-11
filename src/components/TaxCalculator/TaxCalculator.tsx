@@ -10,14 +10,60 @@ export const TaxCalculator: React.FC = () => {
   const [raContributions, setRaContributions] = useState<number>(0);
   const [donations, setDonations] = useState<number>(0);
   const [calculatedTax, setCalculatedTax] = useState<number>(0);
+  const [raTaxSavings, setRaTaxSavings] = useState<number>(0);
+  const [donationsTaxSavings, setDonationsTaxSavings] = useState<number>(0);
+  const [medicalTaxSavings, setMedicalTaxSavings] = useState<number>(0);
+
 
   const grossAnnualIncome = grossMonthlyIncome * 12;
+  const currentTaxYear = 2024; // Assuming current tax year is 2024 for demonstration
 
   useEffect(() => {
-    const currentTaxYear = 2024;
-    const tax = calculateIncomeTax(grossAnnualIncome, currentTaxYear, age);
-    setCalculatedTax(tax);
-  }, [grossAnnualIncome, age]);
+    // Calculate tax with all deductibles
+    const taxWithDeductions = calculateIncomeTax(
+      grossAnnualIncome,
+      currentTaxYear,
+      age,
+      medicalAidContributions,
+      raContributions,
+      donations
+    );
+    setCalculatedTax(taxWithDeductions);
+
+    // Calculate tax without RA contributions for savings comparison
+    const taxWithoutRA = calculateIncomeTax(
+      grossAnnualIncome,
+      currentTaxYear,
+      age,
+      medicalAidContributions,
+      0, // No RA contributions
+      donations
+    );
+    setRaTaxSavings(taxWithoutRA - taxWithDeductions);
+
+    // Calculate tax without Donations for savings comparison
+    const taxWithoutDonations = calculateIncomeTax(
+      grossAnnualIncome,
+      currentTaxYear,
+      age,
+      medicalAidContributions,
+      raContributions,
+      0 // No donations
+    );
+    setDonationsTaxSavings(taxWithoutDonations - taxWithDeductions);
+
+    // Calculate tax without Medical Aid Contributions for savings comparison (MTC)
+    const taxWithoutMedical = calculateIncomeTax(
+      grossAnnualIncome,
+      currentTaxYear,
+      age,
+      0, // No medical aid contributions
+      raContributions,
+      donations
+    );
+    setMedicalTaxSavings(taxWithoutMedical - taxWithDeductions);
+
+  }, [grossAnnualIncome, age, medicalAidContributions, raContributions, donations]);
 
   const formatCurrency = (amount: number) => {
     return amount.toLocaleString('en-ZA', { style: 'currency', currency: 'ZAR' });
@@ -64,6 +110,9 @@ export const TaxCalculator: React.FC = () => {
           value={medicalAidContributions}
           onChange={(e) => setMedicalAidContributions(parseFloat(e.target.value) || 0)}
         />
+        {medicalTaxSavings > 0 && (
+          <p className="text-sm text-green-600">Tax Savings: {formatCurrency(medicalTaxSavings)}</p>
+        )}
       </div>
 
       <div className="grid w-full max-w-sm items-center gap-1.5">
@@ -77,6 +126,9 @@ export const TaxCalculator: React.FC = () => {
           value={raContributions}
           onChange={(e) => setRaContributions(parseFloat(e.target.value) || 0)}
         />
+        {raTaxSavings > 0 && (
+          <p className="text-sm text-green-600">Tax Savings: {formatCurrency(raTaxSavings)}</p>
+        )}
       </div>
 
       <div className="grid w-full max-w-sm items-center gap-1.5">
@@ -90,6 +142,9 @@ export const TaxCalculator: React.FC = () => {
           value={donations}
           onChange={(e) => setDonations(parseFloat(e.target.value) || 0)}
         />
+        {donationsTaxSavings > 0 && (
+          <p className="text-sm text-green-600">Tax Savings: {formatCurrency(donationsTaxSavings)}</p>
+        )}
       </div>
 
       <div className="mt-4">
