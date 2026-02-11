@@ -1,0 +1,8 @@
+{
+"track_id": "tax_calculator_20260211",
+"type": "feature",
+"status": "new",
+"created_at": "2026-02-11T10:19:00Z",
+"updated_at": "2026-02-11T10:19:00Z",
+"description": "Develop a comprehensive South African Tax Calculator, allowing users to input tax deductibles (with illustrative examples via tooltips) and visualize the financial impact of year-end lump-sum investments or contributions to tax-advantaged accounts (like TFSA/RA) on their overall tax liability. The calculator should provide clear visual notes demonstrating potential tax savings."
+}
