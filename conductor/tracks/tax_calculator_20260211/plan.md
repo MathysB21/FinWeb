@@ -8,7 +8,7 @@
     - [ ] Task: Create a new directory `src/components/TaxCalculator`.
     - [ ] Task: Create `src/components/TaxCalculator/index.tsx` for the main component.
     - [ ] Task: Create `src/components/TaxCalculator/TaxCalculator.tsx` for the calculator logic and UI.
-- [x] Task: Implement basic UI for income input.
+- [x] Task: Implement basic UI for income input. [91c5816]
     - [x] Task: Write tests for `TaxCalculator.tsx` to ensure income input functionality.
     - [x] Task: Implement a basic input field for gross income.
 - [ ] Task: Fetch and store South African tax tables.
