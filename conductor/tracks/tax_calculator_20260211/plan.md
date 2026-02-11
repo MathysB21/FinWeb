@@ -18,9 +18,9 @@
 - [x] Task: Implement initial tax calculation logic. [4b30ec3]
     - [x] Task: Write tests for the core tax calculation function based on income and tax tables.
     - [x] Task: Implement a function to calculate basic income tax based on gross income and tax tables.
-- [ ] Task: Display initial calculated tax.
-    - [ ] Task: Write tests to ensure the calculated tax is displayed correctly in the UI.
-    - [ ] Task: Integrate the calculation logic into the `TaxCalculator.tsx` component and display the result.
+- [x] Task: Display initial calculated tax.
+    - [x] Task: Write tests to ensure the calculated tax is displayed correctly in the UI.
+    - [x] Task: Integrate the calculation logic into the `TaxCalculator.tsx` component and display the result.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Setup and Basic Tax Calculation Infrastructure' (Protocol in workflow.md)
 
 ### Phase 2: Deductibles Input and Impact
