@@ -27,7 +27,7 @@
 
 - [x] Task: Add contextual notes to gross income input.
     - [x] Task: Add a helper text/note below the gross income input to clarify it's for yearly income.
-- [x] Task: Display nett monthly income.
+- [x] Task: Display nett monthly income. [3b77e41]
     - [x] Task: Write tests to ensure nett monthly income is calculated and displayed correctly.
     - [x] Task: Implement logic to calculate nett monthly income (Gross Income - Calculated Tax) / 12.
     - [x] Task: Display the calculated nett monthly income below the gross income input.
