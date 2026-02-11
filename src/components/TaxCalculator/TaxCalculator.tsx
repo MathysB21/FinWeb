@@ -6,6 +6,9 @@ import { calculateIncomeTax } from '@/calculator/taxCalculatorLogic';
 export const TaxCalculator: React.FC = () => {
   const [grossMonthlyIncome, setGrossMonthlyIncome] = useState<number>(0);
   const [age, setAge] = useState<number>(30); // Default age for calculation
+  const [medicalAidContributions, setMedicalAidContributions] = useState<number>(0);
+  const [raContributions, setRaContributions] = useState<number>(0);
+  const [donations, setDonations] = useState<number>(0);
   const [calculatedTax, setCalculatedTax] = useState<number>(0);
 
   const grossAnnualIncome = grossMonthlyIncome * 12;
@@ -47,6 +50,39 @@ export const TaxCalculator: React.FC = () => {
           placeholder="e.g., 30"
           value={age}
           onChange={(e) => setAge(parseInt(e.target.value) || 0)}
+        />
+      </div>
+
+      <div className="grid w-full max-w-sm items-center gap-1.5">
+        <Label htmlFor="medicalAidContributions">Medical Aid Contributions</Label>
+        <Input
+          type="number"
+          id="medicalAidContributions"
+          placeholder="e.g., 1000"
+          value={medicalAidContributions}
+          onChange={(e) => setMedicalAidContributions(parseFloat(e.target.value) || 0)}
+        />
+      </div>
+
+      <div className="grid w-full max-w-sm items-center gap-1.5">
+        <Label htmlFor="raContributions">Retirement Annuity Contributions</Label>
+        <Input
+          type="number"
+          id="raContributions"
+          placeholder="e.g., 2000"
+          value={raContributions}
+          onChange={(e) => setRaContributions(parseFloat(e.target.value) || 0)}
+        />
+      </div>
+
+      <div className="grid w-full max-w-sm items-center gap-1.5">
+        <Label htmlFor="donations">Donations to Approved Organisations</Label>
+        <Input
+          type="number"
+          id="donations"
+          placeholder="e.g., 500"
+          value={donations}
+          onChange={(e) => setDonations(parseFloat(e.target.value) || 0)}
         />
       </div>
 

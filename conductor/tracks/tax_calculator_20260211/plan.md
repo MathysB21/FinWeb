@@ -42,11 +42,11 @@
 
 ### Phase 2: Deductibles Input and Impact
 
-- [ ] Task: Implement UI for common tax deductibles.
-    - [ ] Task: Write tests for deductible input fields.
-    - [ ] Task: Add input fields for Medical Aid Contributions.
-    - [ ] Task: Add input fields for Retirement Annuity (RA) Contributions.
-    - [ ] Task: Add input fields for Donations to approved organizations.
+- [x] Task: Implement UI for common tax deductibles.
+    - [x] Task: Write tests for deductible input fields.
+    - [x] Task: Add input fields for Medical Aid Contributions.
+    - [x] Task: Add input fields for Retirement Annuity (RA) Contributions.
+    - [x] Task: Add input fields for Donations to approved organizations.
 - [ ] Task: Create tooltip component for deductible examples.
     - [ ] Task: Write tests for the tooltip component.
     - [ ] Task: Develop a reusable tooltip component.
