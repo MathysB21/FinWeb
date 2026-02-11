@@ -38,19 +38,21 @@ describe('TaxCalculator', () => {
   });
 
   it('should display the calculated nett monthly income', () => {
-    (calculateIncomeTax as vi.Mock).mockImplementation((grossIncome: number) => {
-      // For a grossIncome of 250000, mock tax to be 7765 (as per previous manual verification)
-      if (grossIncome === 250000) return 7765;
+    (calculateIncomeTax as vi.Mock).mockImplementation((grossAnnualIncome: number) => {
+      // Mock tax calculation for 250000 annual income to be 28797
+      if (grossAnnualIncome >= 249999 && grossAnnualIncome <= 250001) return 28797;
       return 0;
     });
 
     render(<TaxCalculator />);
     const incomeInput = screen.getByLabelText(/gross monthly income/i);
 
-    fireEvent.change(incomeInput, { target: { value: '250000' } });
+    fireEvent.change(incomeInput, { target: { value: '20833.33' } }); // Approx 250000 annual
 
-    // (250000 - 7765) / 12 = 242235 / 12 = 20186.25
-    const nettMonthlyDisplay = screen.getByText('Nett Monthly Income: R 20 186,25');
+    // Expected values for grossAnnual = 250000, tax = 28797
+    // Nett Annual = 250000 - 28797 = 221203
+    // Nett Monthly = 221203 / 12 = 18433.5833...
+    const nettMonthlyDisplay = screen.getByText('Nett Monthly Income: R 18 433,58');
     expect(nettMonthlyDisplay).toBeInTheDocument();
   });
 });
