@@ -4,13 +4,13 @@
 
 ### Phase 1: Setup and Basic Tax Calculation Infrastructure
 
-- [ ] Task: Set up the project structure for the Tax Calculator component.
+- [x] Task: Set up the project structure for the Tax Calculator component.
     - [ ] Task: Create a new directory `src/components/TaxCalculator`.
     - [ ] Task: Create `src/components/TaxCalculator/index.tsx` for the main component.
     - [ ] Task: Create `src/components/TaxCalculator/TaxCalculator.tsx` for the calculator logic and UI.
-- [ ] Task: Implement basic UI for income input.
-    - [ ] Task: Write tests for `TaxCalculator.tsx` to ensure income input functionality.
-    - [ ] Task: Implement a basic input field for gross income.
+- [x] Task: Implement basic UI for income input.
+    - [x] Task: Write tests for `TaxCalculator.tsx` to ensure income input functionality.
+    - [x] Task: Implement a basic input field for gross income.
 - [ ] Task: Fetch and store South African tax tables.
     - [ ] Task: Research and define the current South African income tax brackets and rebates.
     - [ ] Task: Create a data structure (e.g., `src/data/taxTables.ts`) to store this information.
