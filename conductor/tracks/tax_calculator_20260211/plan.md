@@ -35,6 +35,9 @@
     - [x] Task: Write tests to ensure nett monthly income is calculated and displayed correctly.
     - [x] Task: Implement logic to calculate nett monthly income (Gross Income - Calculated Tax) / 12.
     - [x] Task: Display the calculated nett monthly income below the gross income input.
+- [ ] Task: Integrate Tax Calculator into main application UI via a tab.
+    - [ ] Task: Modify `src/App.tsx` or `src/components/FinancialCalculators/index.tsx` to include a tab navigation for the Tax Calculator.
+    - [ ] Task: Ensure the Tax Calculator component is accessible via the new tab.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1.1: UI Enhancements for Income Input' (Protocol in workflow.md)
 
 ### Phase 2: Deductibles Input and Impact
