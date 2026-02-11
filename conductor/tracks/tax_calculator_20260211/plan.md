@@ -59,6 +59,9 @@
 - [x] Task: Display tax savings from deductibles. [8a2f9a3]
     - [x] Task: Write tests to verify the accurate display of tax savings.
     - [x] Task: Show a breakdown of how each deductible impacts the final tax liability.
+- [ ] Task: Fix useState ReferenceError and re-enable TaxCalculator.test.tsx tests.
+    - [ ] Task: Investigate and resolve the root cause of the `useState is not defined` error in the Vitest environment for `TaxCalculator.test.tsx`.
+    - [ ] Task: Uncomment and ensure all tests in `src/components/TaxCalculator/TaxCalculator.test.tsx` pass.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Deductibles Input and Impact' (Protocol in workflow.md)
 
 ### Phase 3: Tax-Advantaged Accounts and Investment Impact Visualization
