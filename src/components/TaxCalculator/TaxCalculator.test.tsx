@@ -19,7 +19,7 @@ describe('TaxCalculator', () => {
 
   it('should render an input field for gross income', () => {
     render(<TaxCalculator />);
-    const incomeInput = screen.getByLabelText(/gross income/i);
+    const incomeInput = screen.getByLabelText(/gross monthly income/i);
     expect(incomeInput).toBeInTheDocument();
   });
 
@@ -27,7 +27,7 @@ describe('TaxCalculator', () => {
     (calculateIncomeTax as vi.Mock).mockReturnValue(12345.67); // Mock a specific tax result
 
     render(<TaxCalculator />);
-    const incomeInput = screen.getByLabelText(/gross income/i);
+    const incomeInput = screen.getByLabelText(/gross monthly income/i);
 
     fireEvent.change(incomeInput, { target: { value: '150000' } });
 
@@ -45,7 +45,7 @@ describe('TaxCalculator', () => {
     });
 
     render(<TaxCalculator />);
-    const incomeInput = screen.getByLabelText(/gross income/i);
+    const incomeInput = screen.getByLabelText(/gross monthly income/i);
 
     fireEvent.change(incomeInput, { target: { value: '250000' } });
 
