@@ -21,7 +21,7 @@
 - [x] Task: Display initial calculated tax. [b1e876d]
     - [x] Task: Write tests to ensure the calculated tax is displayed correctly in the UI.
     - [x] Task: Integrate the calculation logic into the `TaxCalculator.tsx` component and display the result.
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Setup and Basic Tax Calculation Infrastructure' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Setup and Basic Tax Calculation Infrastructure' (Protocol in workflow.md) [checkpoint: 304f119]
 
 ### Phase 2: Deductibles Input and Impact
 
