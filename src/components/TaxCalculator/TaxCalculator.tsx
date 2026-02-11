@@ -18,6 +18,8 @@ export const TaxCalculator: React.FC = () => {
     return amount.toLocaleString('en-ZA', { style: 'currency', currency: 'ZAR' });
   };
 
+  const nettMonthlyIncome = (grossIncome - calculatedTax) / 12;
+
   return (
     <div className="p-4 space-y-4">
       <h2 className="text-2xl font-bold">South African Tax Calculator</h2>
@@ -31,6 +33,8 @@ export const TaxCalculator: React.FC = () => {
           value={grossIncome}
           onChange={(e) => setGrossIncome(parseFloat(e.target.value) || 0)}
         />
+        <p className="text-sm text-muted-foreground mt-1">Enter your total annual gross income.</p>
+        <p className="text-sm text-muted-foreground mt-1">Nett Monthly Income: {formatCurrency(nettMonthlyIncome)}</p>
       </div>
 
       <div className="grid w-full max-w-sm items-center gap-1.5">

@@ -25,12 +25,12 @@
 
 ### Phase 1.1: UI Enhancements for Income Input
 
-- [ ] Task: Add contextual notes to gross income input.
-    - [ ] Task: Add a helper text/note below the gross income input to clarify it's for yearly income.
-- [ ] Task: Display nett monthly income.
-    - [ ] Task: Write tests to ensure nett monthly income is calculated and displayed correctly.
-    - [ ] Task: Implement logic to calculate nett monthly income (Gross Income - Calculated Tax) / 12.
-    - [ ] Task: Display the calculated nett monthly income below the gross income input.
+- [x] Task: Add contextual notes to gross income input.
+    - [x] Task: Add a helper text/note below the gross income input to clarify it's for yearly income.
+- [x] Task: Display nett monthly income.
+    - [x] Task: Write tests to ensure nett monthly income is calculated and displayed correctly.
+    - [x] Task: Implement logic to calculate nett monthly income (Gross Income - Calculated Tax) / 12.
+    - [x] Task: Display the calculated nett monthly income below the gross income input.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1.1: UI Enhancements for Income Input' (Protocol in workflow.md)
 
 ### Phase 2: Deductibles Input and Impact
