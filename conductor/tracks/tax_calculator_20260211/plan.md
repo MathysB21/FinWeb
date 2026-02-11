@@ -53,10 +53,10 @@
 - [x] Task: Populate tooltips with South African deductible examples. [597c878]
     - [x] Task: Research and compile examples for each deductible type.
     - [x] Task: Integrate tooltips with deductible input fields.
-- [ ] Task: Update tax calculation logic to include deductibles.
-    - [ ] Task: Write tests for tax calculation with deductibles, covering various scenarios and limits.
-    - [ ] Task: Modify the tax calculation function to incorporate eligible deductibles according to SA tax law.
-- [ ] Task: Display tax savings from deductibles.
+- [x] Task: Update tax calculation logic to include deductibles.
+    - [x] Task: Write tests for tax calculation with deductibles, covering various scenarios and limits.
+    - [x] Task: Modify the tax calculation function to incorporate eligible deductibles according to SA tax law. [3e57e6c]
+- [~] Task: Display tax savings from deductibles.
     - [ ] Task: Write tests to verify the accurate display of tax savings.
     - [ ] Task: Show a breakdown of how each deductible impacts the final tax liability.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Deductibles Input and Impact' (Protocol in workflow.md)
