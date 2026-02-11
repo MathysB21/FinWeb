@@ -11,10 +11,10 @@
 - [x] Task: Implement basic UI for income input. [91c5816]
     - [x] Task: Write tests for `TaxCalculator.tsx` to ensure income input functionality.
     - [x] Task: Implement a basic input field for gross income.
-- [ ] Task: Fetch and store South African tax tables.
-    - [ ] Task: Research and define the current South African income tax brackets and rebates.
-    - [ ] Task: Create a data structure (e.g., `src/data/taxTables.ts`) to store this information.
-    - [ ] Task: Write tests for the tax table data structure and retrieval.
+- [x] Task: Fetch and store South African tax tables.
+    - [x] Task: Research and define the current South African income tax brackets and rebates.
+    - [x] Task: Create a data structure (e.g., `src/data/taxTables.ts`) to store this information.
+    - [x] Task: Write tests for the tax table data structure and retrieval.
 - [ ] Task: Implement initial tax calculation logic.
     - [ ] Task: Write tests for the core tax calculation function based on income and tax tables.
     - [ ] Task: Implement a function to calculate basic income tax based on gross income and tax tables.
