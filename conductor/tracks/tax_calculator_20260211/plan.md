@@ -15,7 +15,7 @@
     - [x] Task: Research and define the current South African income tax brackets and rebates.
     - [x] Task: Create a data structure (e.g., `src/data/taxTables.ts`) to store this information.
     - [x] Task: Write tests for the tax table data structure and retrieval.
-- [x] Task: Implement initial tax calculation logic.
+- [x] Task: Implement initial tax calculation logic. [4b30ec3]
     - [x] Task: Write tests for the core tax calculation function based on income and tax tables.
     - [x] Task: Implement a function to calculate basic income tax based on gross income and tax tables.
 - [ ] Task: Display initial calculated tax.
