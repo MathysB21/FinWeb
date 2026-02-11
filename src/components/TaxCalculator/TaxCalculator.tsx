@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from 'react';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { calculateIncomeTax } from '@/calculator/taxCalculatorLogic';
+import { DeductibleTooltip } from './DeductibleTooltip';
 
 export const TaxCalculator: React.FC = () => {
   const [grossMonthlyIncome, setGrossMonthlyIncome] = useState<number>(0);
@@ -54,7 +54,9 @@ export const TaxCalculator: React.FC = () => {
       </div>
 
       <div className="grid w-full max-w-sm items-center gap-1.5">
-        <Label htmlFor="medicalAidContributions">Medical Aid Contributions</Label>
+        <DeductibleTooltip content="Includes contributions to registered medical schemes. May qualify for Medical Schemes Tax Credit (MTC) and Additional Medical Expenses Tax Credit (AMTC).">
+          <Label htmlFor="medicalAidContributions">Medical Aid Contributions</Label>
+        </DeductibleTooltip>
         <Input
           type="number"
           id="medicalAidContributions"
@@ -65,7 +67,9 @@ export const TaxCalculator: React.FC = () => {
       </div>
 
       <div className="grid w-full max-w-sm items-center gap-1.5">
-        <Label htmlFor="raContributions">Retirement Annuity Contributions</Label>
+        <DeductibleTooltip content="Contributions to approved Retirement Annuity Funds are tax-deductible up to 27.5% of taxable income or R350,000, whichever is lower.">
+          <Label htmlFor="raContributions">Retirement Annuity Contributions</Label>
+        </DeductibleTooltip>
         <Input
           type="number"
           id="raContributions"
@@ -76,7 +80,9 @@ export const TaxCalculator: React.FC = () => {
       </div>
 
       <div className="grid w-full max-w-sm items-center gap-1.5">
-        <Label htmlFor="donations">Donations to Approved Organisations</Label>
+        <DeductibleTooltip content="Donations to approved Section 18A Public Benefit Organisations are tax-deductible up to 10% of taxable income. Requires a Section 18A certificate.">
+          <Label htmlFor="donations">Donations to Approved Organisations</Label>
+        </DeductibleTooltip>
         <Input
           type="number"
           id="donations"

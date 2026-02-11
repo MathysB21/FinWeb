@@ -50,9 +50,9 @@
 - [x] Task: Create tooltip component for deductible examples. [d81d499]
     - [x] Task: Write tests for the tooltip component.
     - [x] Task: Develop a reusable tooltip component.
-- [ ] Task: Populate tooltips with South African deductible examples.
-    - [ ] Task: Research and compile examples for each deductible type.
-    - [ ] Task: Integrate tooltips with deductible input fields.
+- [x] Task: Populate tooltips with South African deductible examples.
+    - [x] Task: Research and compile examples for each deductible type.
+    - [x] Task: Integrate tooltips with deductible input fields.
 - [ ] Task: Update tax calculation logic to include deductibles.
     - [ ] Task: Write tests for tax calculation with deductibles, covering various scenarios and limits.
     - [ ] Task: Modify the tax calculation function to incorporate eligible deductibles according to SA tax law.
