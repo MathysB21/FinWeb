@@ -42,7 +42,7 @@
 
 ### Phase 2: Deductibles Input and Impact
 
-- [x] Task: Implement UI for common tax deductibles.
+- [x] Task: Implement UI for common tax deductibles. [bc26878]
     - [x] Task: Write tests for deductible input fields.
     - [x] Task: Add input fields for Medical Aid Contributions.
     - [x] Task: Add input fields for Retirement Annuity (RA) Contributions.
