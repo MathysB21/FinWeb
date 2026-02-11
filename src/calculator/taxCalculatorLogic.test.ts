@@ -48,4 +48,14 @@ describe('calculateIncomeTax', () => {
     const taxableIncome = 165689; // Threshold for 75+
     expect(calculateIncomeTax(taxableIncome, 2024, 80)).toBe(0);
   });
+
+  it('should correctly calculate tax for income R250,000 (second bracket, age 30)', () => {
+    const taxableIncome = 250000;
+    // Calculation: 42678 (base for second bracket) + (250000 - 237100) * 0.26 - 17235 (primary rebate)
+    // = 42678 + (12900 * 0.26) - 17235
+    // = 42678 + 3354 - 17235
+    // = 46032 - 17235 = 28797
+    const expectedTax = 28797;
+    expect(calculateIncomeTax(taxableIncome, 2024, 30)).toBe(expectedTax);
+  });
 });
