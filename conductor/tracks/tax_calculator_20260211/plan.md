@@ -31,7 +31,7 @@
     - [x] Task: Modify the gross income input field in TaxCalculator.tsx to take monthly input.
     - [x] Task: Implement logic to convert gross monthly income to gross annual income for calculation.
     - [x] Task: Display the calculated gross annual income in a note below the gross monthly income input.
-- [x] Task: Display nett monthly income. [3b77e41]
+- [x] Task: Display nett monthly income. [70e47f5] [3b77e41]
     - [x] Task: Write tests to ensure nett monthly income is calculated and displayed correctly.
     - [x] Task: Implement logic to calculate nett monthly income (Gross Income - Calculated Tax) / 12.
     - [x] Task: Display the calculated nett monthly income below the gross income input.
