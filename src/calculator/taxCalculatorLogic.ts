@@ -1,4 +1,4 @@
-import { taxTables, TaxBracket, TaxRebate, TaxThreshold } from '../data/taxTables';
+import { taxTables } from '../data/taxTables';
 
 export function calculateIncomeTax(grossIncome: number, taxYear: number, age: number): number {
   const yearKey = taxYear.toString() + "/" + (taxYear + 1).toString();
@@ -24,11 +24,21 @@ export function calculateIncomeTax(grossIncome: number, taxYear: number, age: nu
   }
 
   let taxBeforeRebates = 0;
+  
+  // Find the correct tax bracket for the grossIncome
+  let applicableBracket: TaxBracket | undefined;
   for (const bracket of brackets) {
-    if (grossIncome > bracket.min) {
-      const taxableAmountInBracket = Math.min(grossIncome, bracket.max !== null ? bracket.max : grossIncome) - (bracket.min - 1);
-      taxBeforeRebates = bracket.baseTax + (taxableAmountInBracket * bracket.rate);
+    if (grossIncome >= bracket.min && (bracket.max === null || grossIncome <= bracket.max)) {
+      applicableBracket = bracket;
+      break;
     }
+  }
+
+  if (applicableBracket) {
+    taxBeforeRebates = applicableBracket.baseTax + (grossIncome - (applicableBracket.min - 1)) * applicableBracket.rate;
+  } else {
+    // This case should ideally not be reached if brackets cover all income ranges
+    taxBeforeRebates = 0;
   }
 
   // Apply rebates

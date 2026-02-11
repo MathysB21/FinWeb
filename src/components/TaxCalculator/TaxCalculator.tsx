@@ -9,7 +9,6 @@ export const TaxCalculator: React.FC = () => {
   const [calculatedTax, setCalculatedTax] = useState<number>(0);
 
   useEffect(() => {
-    // Assuming current tax year is 2024 for demonstration
     const currentTaxYear = 2024;
     const tax = calculateIncomeTax(grossIncome, currentTaxYear, age);
     setCalculatedTax(tax);
